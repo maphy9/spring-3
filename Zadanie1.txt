@@ -1,0 +1,2 @@
+PagingAndSortingRepository<T, ID>: Rozszerza CrudRepository. Udostępnia metody findAll(Sort sort) oraz findAll(Pageable pageable), które służą odpowiednio do sortowania i stronicowania pobieranych encji.
+JpaRepository<T, ID>: Rozszerza PagingAndSortingRepository oraz QueryByExampleExecutor. Dodaje specyficzne dla JPA operacje, takie jak flush(), saveAndFlush(), usuwanie wsadów (deleteInBatch) oraz zwraca dane jako List zamiast Iterable.
